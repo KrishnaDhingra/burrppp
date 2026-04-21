@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BURRPPP | Desi. Messy. Addictive.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#815f00",
+              "primary-container": "#ff784d",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#ff784d",
+              "on-secondary-fixed": "#403f3f",
+              "secondary-fixed": "#e5e2e1",
+              "tertiary-fixed-dim": "#edb210",
+              "tertiary-dim": "#715300",
+              "surface": "#fffcf7",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed": "#3d2b00",
+              "primary-fixed-dim": "#ff5d25",
+              "on-error-container": "#570008",
+              "on-primary-container": "#460f00",
+              "surface-container-low": "#fcf9f4",
+              "secondary-fixed-dim": "#d6d4d3",
+              "surface-tint": "#b83600",
+              "surface-container": "#f6f3ee",
+              "secondary-dim": "#595858",
+              "inverse-surface": "#0e0e0c",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "on-primary-fixed-variant": "#561500",
+              "surface-container-high": "#f0eee8",
+              "on-surface": "#383835",
+              "error-container": "#fb5151",
+              "on-background": "#383835",
+              "on-tertiary": "#ffffff",
+              "primary": "#b83600",
+              "surface-dim": "#e5e2dc",
+              "secondary-container": "#e5e2e1",
+              "tertiary-container": "#fcc025",
+              "surface-container-highest": "#eae8e2",
+              "surface-bright": "#fffcf7",
+              "inverse-on-surface": "#9e9d98",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#000000",
+              "outline": "#82807c",
+              "outline-variant": "#bbb9b4",
+              "error-dim": "#9f0519",
+              "tertiary-fixed": "#fcc025",
+              "on-secondary-container": "#525151",
+              "surface-variant": "#eae8e2",
+              "secondary": "#656464",
+              "primary-dim": "#a32f00",
+              "inverse-primary": "#fd591e",
+              "on-tertiary-container": "#563e00",
+              "on-primary": "#ffffff",
+              "background": "#fffcf7",
+              "on-tertiary-fixed-variant": "#614700",
+              "on-surface-variant": "#656461",
+              "error": "#c0262d"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .grainy-bg {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBht3ZR7DoONfvZYMwa25Vm-_MD44PGwjREkcWjrDZNrgQZYeJabwC43Lyfxo_kKlCoO08cD9HlIsMwu_8utHf_D4Ii2lr5i0N5HVyqp74aza8k9cUNlnuOE3AlGS55Y6Go93Nun6pg-IP7mHz-lgDLK8XxQ3CvyIuG6qEHIeP9BLvwxQW1QDT4fR2y7Bh5wZ6-WhLv2g5cc2B9zr44gm08dBmiKG-27pNwhHbT7Pqu7f3tfHiqfPNnDMhvLVxb9SUDn0ixW1mKDKHZ);
+            background-blend-mode: overlay;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<nav class="fixed top-0 w-full z-50 border-b-4 border-black bg-[#fffcf7] dark:bg-stone-900/90 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 py-4 max-w-full mx-auto">
+<div class="flex items-center gap-3 hover:skew-x-2 transition-transform duration-150 cursor-pointer">
+<span class="material-symbols-outlined text-[#ff5a1f] text-3xl" data-icon="restaurant">restaurant</span>
+<span class="text-[#b83600] italic font-black text-3xl tracking-tighter font-headline">BURRPPP</span>
+</div>
+<div class="hidden md:flex gap-8 font-headline uppercase tracking-tighter font-black text-xl">
+<a class="text-[#b83600] underline decoration-4 hover:skew-x-2 transition-transform" href="#">MENU</a>
+<a class="text-black font-bold hover:skew-x-2 transition-transform" href="#">LOCATIONS</a>
+<a class="text-black font-bold hover:skew-x-2 transition-transform" href="#">STORY</a>
+<a class="text-black font-bold hover:skew-x-2 transition-transform" href="#">REWARDS</a>
+</div>
+<button class="bg-[#ff5a1f] text-white px-6 py-2 font-headline font-black uppercase tracking-widest border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-y-1 active:shadow-none transition-all">
+                BOOK TABLE
+            </button>
+</div>
+</nav>
+<main class="pt-[80px]">
+<section class="relative min-h-[calc(100vh-80px)] flex items-center justify-center border-b-8 border-black overflow-hidden bg-surface">
+<div class="absolute inset-0 opacity-40 mix-blend-multiply">
+<img alt="Soft food background" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATeVjPzM-TqnDiTjuPKEebblVdKLEgU7R1sh6qnhqy-JylfkfjHx9oRW4EBXkoqnUQbIPx01rQMIwxERsM9sG81Q7UYRBYa2sgDhYpwP4oog9g1Q8dx5D-kGzuuqwzOdp_FEOQhFy0xXydxf5haJHoWLToDXi4-p-GnPKJD9YInGFofqUnzon8IAsP68yfE1dQmdQMBWFLJbAvZOyg_TsJuPEyS5PvJvrqbUZc1PVren6Tgskks_tRacwAK8D8hFhhXrp9rqjfT_8_"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-b from-surface via-transparent to-surface opacity-80"></div>
+<div class="relative z-10 max-w-4xl px-6 text-center">
+<div class="inline-block bg-[#fcc025] border-4 border-black px-4 py-1 font-headline font-black text-lg uppercase tracking-tight mb-8 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] -rotate-1">
+                NOW OPEN IN DLF PHASE 3! 🌶️
+            </div>
+<h1 class="font-headline font-black text-6xl md:text-[120px] leading-[0.9] tracking-tighter text-[#383835] mb-6">
+                DESI. MESSY.<br/>
+<span class="text-[#ff5a1f] italic">ADDICTIVE.</span>
+</h1>
+<p class="text-xl md:text-2xl font-bold text-on-surface-variant max-w-2xl mx-auto mb-12 leading-tight">
+                The high-octane collision of Indian street flavors and messy fast food. No rules, just spice.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="w-full sm:w-auto bg-[#ff5a1f] text-white px-10 py-5 font-headline font-black text-2xl uppercase border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                    BOOK A TABLE
+                </button>
+<button class="w-full sm:w-auto bg-white text-black px-10 py-5 font-headline font-black text-2xl uppercase border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                    VIEW MENU
+                </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-10 w-32 h-32 md:w-48 md:h-48 border-4 border-black rotate-[-12deg] opacity-20 grayscale pointer-events-none hidden lg:block">
+<img alt="Decorative food" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwHaAhuSpRuwEjNKoa_NzU3pi1RGJz8tPcVNFNa0xlX13p1uV3u-Qw9T-dNk55u5hwNQ6mJHjBILGvd2KFjM9MZiuBHPeabFbHhtw4_8G4jqrj4UZykoHN-jb4qm3QnD2jKrwKkZSHs_LM9u5ejHPi87ZNmZ_FF_Q7CPI_UIpybuVLlvPy5xEUx0bDJI0YeNyfpofPfBbCgTnjrpP-TjI2k14yNWwA-6nBYPmyKQ2PvhgXgil265wqHgv7V49LkdwwOyTobuBgVckb"/>
+</div>
+<div class="absolute top-20 right-10 w-32 h-32 md:w-48 md:h-48 border-4 border-black rotate-[8deg] opacity-20 grayscale pointer-events-none hidden lg:block">
+<img alt="Decorative food" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMl33paTO2sCMAFLQ8Hpi99wkgUc_o1O_EDV1uJTqKCwJ78YMUG69OOS2jU6VCd1-tY433z53OutFdPR2tFcggbpnAyMilxvxZ-0ESUWVyRMQ-NRoIzbsTobCFDh69elSABEWGLRycYGb5cvwYxchNvsX7Lyn2UC14BaKZfwS5rchDsWxM_y56MW1Z6HqzOkMViZ5_M-OPS9mkKMHd55Jse5hvHAlSmJUTGgOt019aQnLjfnfUsOO71m3W5FNpGeDF9dc1hG5sh4QB"/>
+</div>
+</section>
+<section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<h2 class="font-headline font-black text-5xl md:text-7xl uppercase tracking-tighter">THE HIT LIST</h2>
+<p class="font-bold text-xl text-primary">BESTSELLERS &amp; NEW DROPS</p>
+</div>
+<button class="font-headline font-black text-2xl underline decoration-4 underline-offset-8 hover:text-primary transition-colors">VIEW FULL MENU</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 group relative border-4 border-black p-8 bg-surface-container shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 transition-all">
+<div class="flex flex-col md:flex-row gap-8">
+<div class="w-full md:w-1/2">
+<div class="bg-error text-white inline-block px-3 py-1 font-headline font-black text-sm mb-4 rotate-[-1deg]">MUST TRY</div>
+<h3 class="font-headline font-black text-4xl mb-4 leading-tight">BUTTER CHICKEN POUTINE</h3>
+<p class="text-lg font-medium mb-6">Crispy hand-cut fries smothered in velvety makhani gravy, cheese curds, and tandoori chicken chunks. A Delhi-Toronto love story.</p>
+<div class="flex items-center gap-4">
+<span class="text-3xl font-black font-headline">₹449</span>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed px-6 py-2 border-2 border-black font-black uppercase shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 transition-all">ADD</button>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-64 overflow-hidden border-4 border-black rotate-2">
+<img alt="Butter chicken dish" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9wODdXZENuhoTIXNz6F1MG8ohKgD381IDvyp49tZMh_Bb7xCruYraFX9SsuCVwvc30Drn3BQS-SOWaC2xWnZkshHsMIClnrajNVnnnrGnSdD42vOKpvogOqTVIkDCXhDQRZWtcAuz6jQ7G_m__MKiTDGttgv0Ll25RalRjfypealCecV9nDMODfron87g5VRo_L0SmnsqPus3TdQouSw_VBlgVo5oTTxDYqxCZJthG3OcjfRjZdLwpHXy9LH-Upq_a5A7q3OHTelJ"/>
+</div>
+</div>
+</div>
+<div class="bg-black text-white p-8 border-4 border-black shadow-[8px_8px_0px_0px_#ff5a1f] flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-black text-3xl mb-4 text-primary-container">SPICY METER</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center border-b border-white/20 pb-2">
+<span class="font-bold">Mild Child</span>
+<span class="material-symbols-outlined text-green-500" data-icon="fiber_manual_record">fiber_manual_record</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/20 pb-2">
+<span class="font-bold">Desi Heat</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-yellow-500" data-icon="local_fire_department">local_fire_department</span>
+<span class="material-symbols-outlined text-yellow-500" data-icon="local_fire_department">local_fire_department</span>
+</div>
+</div>
+<div class="flex justify-between items-center pb-2">
+<span class="font-bold text-error">Hospital Grade</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-error" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="material-symbols-outlined text-error" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="material-symbols-outlined text-error" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<p class="text-sm italic opacity-70">"Proceed with a glass of lassi on standby."</p>
+</div>
+</div>
+<div class="bg-surface-container-low border-4 border-black p-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 transition-all group">
+<div class="h-48 mb-4 overflow-hidden border-2 border-black -rotate-1">
+<img alt="Kurkure Momos" class="w-full h-full object-cover group-hover:scale-110 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwHaAhuSpRuwEjNKoa_NzU3pi1RGJz8tPcVNFNa0xlX13p1uV3u-Qw9T-dNk55u5hwNQ6mJHjBILGvd2KFjM9MZiuBHPeabFbHhtw4_8G4jqrj4UZykoHN-jb4qm3QnD2jKrwKkZSHs_LM9u5ejHPi87ZNmZ_FF_Q7CPI_UIpybuVLlvPy5xEUx0bDJI0YeNyfpofPfBbCgTnjrpP-TjI2k14yNWwA-6nBYPmyKQ2PvhgXgil265wqHgv7V49LkdwwOyTobuBgVckb"/>
+</div>
+<h4 class="font-headline font-black text-2xl uppercase mb-2">KURKURE MOMOS 2.0</h4>
+<p class="text-sm font-bold mb-4">Double-crunch coating, fiery garlic chutney core.</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-black font-headline">₹299</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</div>
+</div>
+<div class="md:col-span-2 group relative border-4 border-black p-8 bg-tertiary-container shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 transition-all">
+<div class="flex flex-col md:flex-row-reverse gap-8">
+<div class="w-full md:w-1/2">
+<div class="bg-black text-white inline-block px-3 py-1 font-headline font-black text-sm mb-4">NEW DROP</div>
+<h3 class="font-headline font-black text-4xl mb-4 leading-tight">PANEER TIKKA TACOS</h3>
+<p class="text-lg font-bold mb-6 text-on-tertiary-container">Smoky tandoori paneer in soft corn tortillas with pickled onions and mint-creme. The Indo-Mex we deserve.</p>
+<div class="flex items-center gap-4">
+<span class="text-3xl font-black font-headline">₹389</span>
+<button class="bg-black text-white px-6 py-2 border-2 border-black font-black uppercase shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)]">GRAB IT</button>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-64 overflow-hidden border-4 border-black -rotate-2">
+<img alt="Paneer Tacos" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMl33paTO2sCMAFLQ8Hpi99wkgUc_o1O_EDV1uJTqKCwJ78YMUG69OOS2jU6VCd1-tY433z53OutFdPR2tFcggbpnAyMilxvxZ-0ESUWVyRMQ-NRoIzbsTobCFDh69elSABEWGLRycYGb5cvwYxchNvsX7Lyn2UC14BaKZfwS5rchDsWxM_y56MW1Z6HqzOkMViZ5_M-OPS9mkKMHd55Jse5hvHAlSmJUTGgOt019aQnLjfnfUsOO71m3W5FNpGeDF9dc1hG5sh4QB"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-black text-white py-32 overflow-hidden border-y-8 border-[#ff5a1f]">
+<div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-10 -left-10 w-full h-full border-4 border-[#ff5a1f] z-0"></div>
+<img alt="Chef working" class="relative z-10 w-full h-[500px] object-cover border-4 border-white shadow-[12px_12px_0px_0px_#b83600]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzKd-zeHrT2ydqiQNMMybhudcf-FgUXtfPqXuGl2n_JUJfeHpx-ptyJU9kTJHMQM2pxq1Q5FtD_S7SzA7ZnxhzX4CsYlUQB_inGorZbPYwP-pDpChZF6iFvc7FRhCQdG7lMicqdxL6yTX4kAl9dIX81a3LPTf6xeInyq23EhKUrZlTNZN7hjEQWsWJtQU1wIe-nXPOHFqbKhDHvWXEXFAojdyPg6P7-cjpF_bfkXdY2atZBTrTMP7NzjABW0DCM6nixhbyvKRbiEom"/>
+<div class="absolute -bottom-6 -right-6 bg-tertiary-fixed text-black p-6 border-4 border-black z-20 rotate-3">
+<span class="font-headline font-black text-4xl">100% FRESH</span>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="font-headline font-black text-6xl md:text-8xl mb-8 leading-[0.85] tracking-tighter">WHY WE<br/><span class="text-[#ff5a1f] italic">BURRPPP?</span></h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<span class="font-headline font-black text-5xl text-[#ff5a1f]">01.</span>
+<div>
+<h4 class="font-headline font-black text-2xl uppercase mb-2">CHAOS BY DESIGN</h4>
+<p class="text-lg text-stone-400 font-medium">We don't do boring. Our flavors are loud, our portions are massive, and we don't care about "proper" dining etiquette.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="font-headline font-black text-5xl text-[#ff5a1f]">02.</span>
+<div>
+<h4 class="font-headline font-black text-2xl uppercase mb-2">THE TANDOOR TRUTH</h4>
+<p class="text-lg text-stone-400 font-medium">Real clay ovens, real charcoal, real smoky depth. No shortcuts, just pure heat and tradition flipped on its head.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="font-headline font-black text-5xl text-[#ff5a1f]">03.</span>
+<div>
+<h4 class="font-headline font-black text-2xl uppercase mb-2">STREET SOUL</h4>
+<p class="text-lg text-stone-400 font-medium">Inspired by the vendors of Chandni Chowk and the energy of CyberHub. We are the pulse of Gurgaon food culture.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-12 bg-surface">
+<div class="text-center mb-16">
+<h2 class="font-headline font-black text-5xl uppercase tracking-tighter mb-2">SPOTTED AT BURRPPP</h2>
+<p class="font-bold text-xl text-[#ff5a1f]">TAG US @BURRPPPGURGAON #STREETHEAT</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+<div class="aspect-square border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] overflow-hidden">
+<img alt="Burger Close-up" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATeVjPzM-TqnDiTjuPKEebblVdKLEgU7R1sh6qnhqy-JylfkfjHx9oRW4EBXkoqnUQbIPx01rQMIwxERsM9sG81Q7UYRBYa2sgDhYpwP4oog9g1Q8dx5D-kGzuuqwzOdp_FEOQhFy0xXydxf5haJHoWLToDXi4-p-GnPKJD9YInGFofqUnzon8IAsP68yfE1dQmdQMBWFLJbAvZOyg_TsJuPEyS5PvJvrqbUZc1PVren6Tgskks_tRacwAK8D8hFhhXrp9rqjfT_8_"/>
+</div>
+<div class="aspect-square border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] bg-primary-container p-6 flex flex-col justify-center items-center text-center -rotate-2">
+<span class="font-headline font-black text-4xl mb-2">50K+</span>
+<p class="font-bold leading-tight uppercase">MOMOS CRUNCHED WEEKLY</p>
+</div>
+<div class="aspect-square border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] overflow-hidden rotate-1">
+<img alt="Friends dining" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmMbwC0quP5VsreiJnnknoLbQTfjYxAcmvATl5U1x-bZ1lRVMFXwpqXJcT6T4C7gPtEc7kTvBYXX5QneS_NKcyQaGVXT0XfjIjYtiYhxAeejoFBf-MOSra5uX1tHv7ru1wes4gFnQKDoPbfD6aiio4G7XNjhs7TlEVQWdBYJsFFXYr4HQUgMqsUY6UX3FSD-iUM4-M_yup9R1sr78QUxuNsDiMXM9j6t6np3jzbJz2w9DJ2JZctdJ8v5Ptp8BvY9rqozwhpMkYdF_o"/>
+</div>
+<div class="aspect-square border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] overflow-hidden">
+<img alt="Spicy Curry" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDagAHzXieFu0qExt44vpIqQNB4h_6_RcfWz1BPGzXLK5qQ-HwommZZcKGpFmD-BtAZmP_oU9GCyagkHCSKZirVsYIlJw-PDCqt-0hScOKRVfwiKtqyDFWM46TIKD-0D-gTHx5kPVw41flyNHXty2sfjAj6EG0Z_LmlRIQfuClgeRKYkFKrvNszlLEYpfRDRFglf1t9qOcFeUa96lbB5iC8XWdssKM6F2OLTIUUWtZOYtykoy1GuFO4LMOyGwxqU9W3UHNgo6_Df_SP"/>
+</div>
+<div class="aspect-square border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] bg-tertiary-container p-6 flex flex-col justify-center items-center text-center rotate-2">
+<span class="material-symbols-outlined text-5xl mb-2" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="font-bold leading-tight uppercase">4.8 GOOGLE RATING</p>
+</div>
+</div>
+</section>
+<section class="flex flex-col md:flex-row min-h-[600px] border-t-8 border-black">
+<div class="w-full md:w-1/2 relative bg-surface-container-highest">
+<img alt="Gurgaon map" class="w-full h-full object-cover grayscale opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADsd5grGhMaia6oKsui4f3uw7ieiSmEgdS9jApGYUQ9KFZCWu3_4BxLMcL7HUWn34H48YQ0wd4_hhxtI47vNGr3GjbtMTUqZOVPRyDLo9RJ3hfzc-8hMQ1ov5X_vsQ7j3T2zpUmEGenxkwd6Yuh_O7o2YUb7WcIfVeJXXYYN97eu6sBb8Tr5go6RyhLQfGoeSTRlMuA9CS9TX26FlDyZYVGsetYS0bU5lebdiPetfKGc2xtRtTGff02D-WqfsRWIJitjmkUrz6vFaE"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-[#ff5a1f] text-white p-6 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] rotate-[-5deg]">
+<span class="material-symbols-outlined text-4xl block mb-2" data-icon="location_on">location_on</span>
+<h3 class="font-headline font-black text-2xl uppercase">FIND THE FIRE</h3>
+<p class="font-bold">SECTOR 29, GURGAON</p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 bg-surface p-12 md:p-24 flex flex-col justify-center">
+<h2 class="font-headline font-black text-5xl md:text-7xl mb-8 leading-tight tracking-tighter uppercase">SECURE YOUR SPOT</h2>
+<div class="space-y-6 max-w-md">
+<div class="group">
+<label class="block font-headline font-black uppercase text-sm mb-2">NUMBER OF RAVENOUS HUMANS</label>
+<select class="w-full bg-white border-4 border-black p-4 font-bold shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] focus:translate-x-1 focus:translate-y-1 focus:shadow-none transition-all outline-none">
+<option>2 PEOPLE</option>
+<option>4 PEOPLE</option>
+<option>6+ PEOPLE (GANG WAR)</option>
+</select>
+</div>
+<div class="group">
+<label class="block font-headline font-black uppercase text-sm mb-2">DATE &amp; TIME</label>
+<input class="w-full bg-white border-4 border-black p-4 font-bold shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] focus:translate-x-1 focus:translate-y-1 focus:shadow-none transition-all outline-none" type="datetime-local"/>
+</div>
+<button class="w-full bg-[#ff5a1f] text-white py-6 border-4 border-black font-headline font-black text-2xl uppercase shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                        BOOK THE TABLE
+                    </button>
+<div class="pt-8 border-t-2 border-dashed border-black">
+<div class="flex justify-between font-bold">
+<span>MON - THU</span>
+<span>12:00 PM - 11:30 PM</span>
+</div>
+<div class="flex justify-between font-bold text-[#ff5a1f]">
+<span>FRI - SUN</span>
+<span>12:00 PM - 01:00 AM</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full border-t-8 border-[#ff5a1f] bg-black">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 px-12 py-16 w-full max-w-full mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="text-[#fcc025] font-black text-4xl tracking-tighter font-headline">BURRPPP</span>
+<p class="text-stone-400 font-bold font-headline text-sm tracking-widest uppercase">© 2024 BURRPPP GURGAON. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-headline font-bold uppercase text-sm tracking-widest">
+<a class="text-stone-400 hover:text-[#fcc025] hover:italic transition-colors duration-200" href="#">MENU</a>
+<a class="text-stone-400 hover:text-[#fcc025] hover:italic transition-colors duration-200" href="#">LOCATIONS</a>
+<a class="text-stone-400 hover:text-[#fcc025] hover:italic transition-colors duration-200" href="#">INSTAGRAM</a>
+<a class="text-stone-400 hover:text-[#fcc025] hover:italic transition-colors duration-200" href="#">CAREERS</a>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 border-2 border-[#ff5a1f] flex items-center justify-center text-[#ff5a1f] hover:bg-[#ff5a1f] hover:text-black transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</div>
+<div class="w-12 h-12 border-2 border-[#ff5a1f] flex items-center justify-center text-[#ff5a1f] hover:bg-[#ff5a1f] hover:text-black transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
